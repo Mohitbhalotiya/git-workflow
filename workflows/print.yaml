@@ -1,0 +1,16 @@
+name: print message
+on:
+  push:
+   branches: 
+    - main
+  
+  jobs:
+    say hello: 
+      runs on: ubuntu-latest
+
+      steps:
+       - name: print a message
+         run: echo "Hello! a push detected on a main branch" 
+
+         name: print a second message
+         run: echo "Hello! A second push detected on main branch" 
